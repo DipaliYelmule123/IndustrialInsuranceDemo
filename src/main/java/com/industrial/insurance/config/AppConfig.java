@@ -22,7 +22,7 @@ public class AppConfig {
         http
             .csrf(csrf -> csrf.disable())
             .authorizeHttpRequests(auth -> auth
-                    .requestMatchers("/api/v1/auth/login").permitAll()
+                    .requestMatchers("/api/v1/auth/login", "/api/v1/auth/forgot-password").permitAll()
                     .requestMatchers("/api/v1/auth/unlock-account").hasRole("ADMIN")
                     .anyRequest().authenticated()
             )

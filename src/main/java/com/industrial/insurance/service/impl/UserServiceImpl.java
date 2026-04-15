@@ -26,7 +26,6 @@ public class UserServiceImpl implements UserService{
 	   user.setRole(userDto.getRole());
 	   user.setUsername(userDto.getUsername());
 	   user.setPassword(userDto.getPassword());
-
 	   User savedUser = repository.save(user);
 
 	     return new UserDto(
